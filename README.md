@@ -18,3 +18,5 @@ In this repository, you’ll find a Jupyter Notebook (`FeatureSelection.ipynb`) 
 **Clone the repository**
    ```bash
    git clone https://github.com/vedantbhavsar17/FeatureSelectionFilterTechnique.git
+
+   run FeatureSelection.ipynb
